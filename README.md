@@ -4,6 +4,8 @@ Welcome to the **Google Sheets for Data Analysis** course!
 
 In this hands-on course, we'll explore how to use Google Sheets for real-world data analysis—from importing and preparing raw data to building an interactive analytical dashboard.
 
+![Sales Dashboard Preview]<img width="1792" height="1007" alt="Pink Simple Ideas Youtube Thumbnail (1)" src="https://github.com/user-attachments/assets/f95b42b5-cff8-4ce9-b1b4-548dd33c7df1" />
+
 Google Sheets is a powerful and accessible tool for working with data. Here are a few reasons why it's a great starting point for aspiring data analysts:
 
 - **Free to use:** Google Sheets is available at no cost with a personal Google account.
