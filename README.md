@@ -16,6 +16,14 @@ Google Sheets is a powerful and accessible tool for working with data. Here are 
 
 The goal of this course isn't simply to learn spreadsheet functions. It's to understand the **end-to-end data analysis process** and apply it to a practical project.
 
+### Course Materials
+
+All the resources you need to follow along are available in this repository:
+
+- **[Initial Data](./Initial%20Data/)** — Source datasets used throughout the course.
+- **[Reports](./Reports/)** — Example analytical reports, including data quality assessments and recommendations.
+
+You can download everything using **Code → Download ZIP**.
 ## What You'll Learn
 
 ### 1. Importing Data from Different Sources
